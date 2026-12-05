@@ -1,0 +1,37 @@
+{
+  "case": "elisa-001-4pl-exact",
+  "verification_status": "pilot: computed by the applicant's script, not yet checked by the external verifier",
+  "expected": {
+    "lower_asymptote": {
+      "value": 0.05,
+      "rel_tol": 0.0001
+    },
+    "upper_asymptote": {
+      "value": 2.5,
+      "rel_tol": 0.0001
+    },
+    "ec50": {
+      "value": 50.0,
+      "rel_tol": 0.0001
+    },
+    "abs_hill_slope": {
+      "value": 1.2,
+      "rel_tol": 0.0001
+    },
+    "concentration.S1": {
+      "value": 14.425208621424975,
+      "rel_tol": 0.0001
+    },
+    "concentration.S2": {
+      "value": 34.17146719634627,
+      "rel_tol": 0.0001
+    },
+    "concentration.S3": {
+      "value": 155.42606200489527,
+      "rel_tol": 0.0001
+    },
+    "concentration.S4": {
+      "not_computable": true
+    }
+  }
+}

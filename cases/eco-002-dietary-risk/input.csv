@@ -1,0 +1,5 @@
+contaminant,concentration_mg_per_kg_ww,rfd_mg_per_kg_bw_day,csf_per_mg_per_kg_bw_day
+Cd,0.05,0.001,
+MeHg,0.12,0.0001,
+Pb,0.2,0.0035,
+iAs,0.03,0.0003,1.5

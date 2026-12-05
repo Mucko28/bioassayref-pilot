@@ -1,0 +1,50 @@
+{
+  "case": "eco-001-pollution-indices",
+  "verification_status": "pilot: computed by the applicant's script, not yet checked by the external verifier",
+  "expected": {
+    "cf.Cd": {
+      "value": 4.0,
+      "rel_tol": 1e-09
+    },
+    "igeo.Cd": {
+      "value": 1.415037499278844,
+      "rel_tol": 1e-09
+    },
+    "cf.Pb": {
+      "value": 2.25,
+      "rel_tol": 1e-09
+    },
+    "igeo.Pb": {
+      "value": 0.5849625007211562,
+      "rel_tol": 1e-09
+    },
+    "cf.Zn": {
+      "value": 1.894736842105263,
+      "rel_tol": 1e-09
+    },
+    "igeo.Zn": {
+      "value": 0.3370349872775707,
+      "rel_tol": 1e-09
+    },
+    "cf.Cu": {
+      "value": 0.8444444444444444,
+      "rel_tol": 1e-09
+    },
+    "igeo.Cu": {
+      "value": -0.8288880836072454,
+      "rel_tol": 1e-09
+    },
+    "cf.Ni": {
+      "value": 0.3235294117647059,
+      "rel_tol": 1e-09
+    },
+    "igeo.Ni": {
+      "value": -2.2129937233341983,
+      "rel_tol": 1e-09
+    },
+    "pli": {
+      "value": 1.3603643808436585,
+      "rel_tol": 1e-09
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "case": "eco-002-dietary-risk",
+  "verification_status": "pilot: computed by the applicant's script, not yet checked by the external verifier",
+  "expected": {
+    "edi.Cd": {
+      "value": 2.1428571428571428e-05,
+      "rel_tol": 1e-09
+    },
+    "thq.Cd": {
+      "value": 0.02142857142857143,
+      "rel_tol": 1e-09
+    },
+    "edi.MeHg": {
+      "value": 5.142857142857143e-05,
+      "rel_tol": 1e-09
+    },
+    "thq.MeHg": {
+      "value": 0.5142857142857142,
+      "rel_tol": 1e-09
+    },
+    "edi.Pb": {
+      "value": 8.571428571428571e-05,
+      "rel_tol": 1e-09
+    },
+    "thq.Pb": {
+      "value": 0.024489795918367346,
+      "rel_tol": 1e-09
+    },
+    "edi.iAs": {
+      "value": 1.2857142857142857e-05,
+      "rel_tol": 1e-09
+    },
+    "thq.iAs": {
+      "value": 0.04285714285714286,
+      "rel_tol": 1e-09
+    },
+    "cr.iAs": {
+      "value": 1.9285714285714285e-05,
+      "rel_tol": 1e-09
+    },
+    "hazard_index": {
+      "value": 0.6030612244897959,
+      "rel_tol": 1e-09
+    }
+  }
+}
